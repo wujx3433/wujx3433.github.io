@@ -7,8 +7,8 @@ Rating：15158
 ============================================================
                           B50 数据汇总                          
 ============================================================
-旧版本 Best 35 总分：10704
-现版本 Best 15 总分：4454
+旧版本 Best 35 总分：10700
+现版本 Best 15 总分：4450
 
 ============================================================
                         旧版本 Best 35                         
@@ -22,39 +22,39 @@ Rating：15158
 	  FC+	  SYNC PLAY
 
 [2]
-  曲名: 病み垢ステロイド
-  难度: 13+ (MASTER)
-  达成率: 100.5288%
-  DX Rating: 312  评级: SSS+
-	  FC	  SYNC PLAY
-
-[3]
   曲名: Knight Rider
   难度: 13+ (MASTER)
   达成率: 100.9002%
   DX Rating: 310  评级: SSS+
 	  FC+	  SYNC PLAY
 
-[4]
+[3]
   曲名: enchanted wanderer
   难度: 13+ (MASTER)
   达成率: 100.8207%
   DX Rating: 310  评级: SSS+
 	  FC	  FS
 
-[5]
+[4]
   曲名: 花と、雪と、ドラムンベース。
   难度: 13+ (Re:MASTER)
   达成率: 100.6024%
   DX Rating: 310  评级: SSS+
 	  FC+	  FS
 
-[6]
+[5]
   曲名: Blows Up Everything
   难度: 13+ (MASTER)
   达成率: 100.5393%
   DX Rating: 310  评级: SSS+
 		  SYNC PLAY
+
+[6]
+  曲名: 病み垢ステロイド
+  难度: 13+ (MASTER)
+  达成率: 100.5288%
+  DX Rating: 310  评级: SSS+
+	  FC	  SYNC PLAY
 
 [7]
   曲名: 終点
@@ -78,74 +78,74 @@ Rating：15158
 	  FC	  SYNC PLAY
 
 [10]
-  曲名: ゆけむり魂温泉 II
-  难度: 13+ (MASTER)
-  达成率: 100.6438%
-  DX Rating: 308  评级: SSS+
-	  FC	
-
-[11]
   曲名: 無敵We are one!!
   难度: 13+ (MASTER)
   达成率: 100.5949%
   DX Rating: 308  评级: SSS+
 	  FC	  FS
 
-[12]
+[11]
   曲名: 最っ高のエンタメだ!!
   难度: 13+ (MASTER)
   达成率: 100.5766%
   DX Rating: 308  评级: SSS+
 	  FC	  SYNC PLAY
 
-[13]
+[12]
   曲名: Altale
   难度: 13+ (MASTER)
   达成率: 100.5389%
   DX Rating: 308  评级: SSS+
 	  FC+	  SYNC PLAY
 
-[14]
-  曲名: プラネタリウム・レヴュー
-  难度: 13+ (Re:MASTER)
-  达成率: 100.5123%
-  DX Rating: 308  评级: SSS+
-		  SYNC PLAY
-
-[15]
+[13]
   曲名: 星空パーティーチューン
   难度: 13+ (MASTER)
   达成率: 100.5114%
   DX Rating: 308  评级: SSS+
 		  SYNC PLAY
 
-[16]
+[14]
   曲名: Never Give Up!
   难度: 13+ (Re:MASTER)
   达成率: 100.5078%
   DX Rating: 308  评级: SSS+
 	  FC	  SYNC PLAY
 
-[17]
+[15]
   曲名: バカ通信
   难度: 13+ (MASTER)
   达成率: 100.6567%
   DX Rating: 306  评级: SSS+
 	  FC	  FS
 
-[18]
+[16]
+  曲名: ゆけむり魂温泉 II
+  难度: 13+ (MASTER)
+  达成率: 100.6438%
+  DX Rating: 306  评级: SSS+
+	  FC	
+
+[17]
   曲名: リフヴェイン
   难度: 13+ (MASTER)
   达成率: 100.5619%
   DX Rating: 306  评级: SSS+
 		  SYNC PLAY
 
-[19]
+[18]
   曲名: エスオーエス
   难度: 13+ (MASTER)
   达成率: 100.5320%
   DX Rating: 306  评级: SSS+
 	  FC	  SYNC PLAY
+
+[19]
+  曲名: プラネタリウム・レヴュー
+  难度: 13+ (Re:MASTER)
+  达成率: 100.5123%
+  DX Rating: 306  评级: SSS+
+		  SYNC PLAY
 
 [20]
   曲名: INTERNET OVERDOSE
@@ -242,14 +242,14 @@ Rating：15158
   曲名: ウミユリ海底譚
   难度: 13 (MASTER)
   达成率: 101.0000%
-  DX Rating: 301  评级: SSS+
+  DX Rating: 302  评级: SSS+
 	  AP+	  FS
 
 [34]
   曲名: Believe the Rainbow
   难度: 13 (MASTER)
   达成率: 101.0000%
-  DX Rating: 301  评级: SSS+
+  DX Rating: 302  评级: SSS+
 	  AP+	  FS+
 
 [35]
@@ -267,14 +267,14 @@ Rating：15158
   曲名: ありきたりな恋の歌
   难度: 13+ (MASTER)
   达成率: 100.7690%
-  DX Rating: 310  评级: SSS+
+  DX Rating: 308  评级: SSS+
 		
 
 [2]
   曲名: M@GICAL☆CURE! LOVE ♥ SHOT!
   难度: 13+ (MASTER)
   达成率: 100.6346%
-  DX Rating: 308  评级: SSS+
+  DX Rating: 306  评级: SSS+
 	  FC+	
 
 [3]
