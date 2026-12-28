@@ -175,3 +175,5 @@ All rights reserved.
 </a>
 
 <a href="./feats.html" class="purple-btn">本站被支持的特性</a>
+
+<a href="./guide.html" class="purple-btn">编辑指南</a>

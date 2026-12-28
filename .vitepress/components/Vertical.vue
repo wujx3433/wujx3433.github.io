@@ -431,4 +431,40 @@ if(import.meta.hot) {
   }
 }
 
+/* ---------- 暗黑模式（原先写在 theme/custom.css，统一并入本组件） ---------- */
+html.dark .vertical-layout-container {
+  color: #E5E5E5;
+  background-color: #2a2a2a;
+  background-image:
+    linear-gradient(90deg, rgba(255,255,255,0.01) 1px, transparent 1px),
+    linear-gradient(rgba(255,255,255,0.01) 1px, transparent 1px);
+}
+
+/* 暗黑模式vertical单页底色 */
+html.dark .vertical-layout-container > * {
+  background-color: #333330;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  border-inline-start: 1px solid rgba(255,255,255,0.05);
+}
+
+html.dark .vertical-layout-container blockquote {
+  border-block-end: 2px solid rgba(241, 137, 189, 0.4);
+  background-color: rgba(42, 42, 40, 0.6);
+}
+
+html.dark .vertical-layout-container table {
+  border-color: rgba(180, 150, 100, 0.3);
+  background-color: rgba(42, 42, 40, 0.8);
+}
+html.dark .vertical-layout-container th {
+  background-color: rgba(180, 150, 100, 0.2);
+  border-color: rgba(180, 150, 100, 0.3);
+}
+html.dark .vertical-layout-container td {
+  border-color: rgba(180, 150, 100, 0.3);
+}
+html.dark .vertical-layout-container tr:hover td {
+  background-color: rgba(180, 150, 100, 0.1);
+}
+
 </style>

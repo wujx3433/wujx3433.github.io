@@ -1,7 +1,7 @@
 import path from 'node:path';
 import { defineConfig } from 'vitepress';
 import mathjax3 from 'markdown-it-mathjax3';
-import { syncVertical } from '../scripts/sync-vertical.mjs';
+import { syncVertical } from './scripts/sync-vertical.mjs';
 
 const rootDir = path.resolve(__dirname, '..');
 

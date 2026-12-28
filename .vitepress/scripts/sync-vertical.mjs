@@ -8,17 +8,17 @@
  * frontmatter 写 `vertical: false` 可跳过派生（例如 PDF 阅读页、草稿）。
  *
  * 用法：
- *   node scripts/sync-vertical.mjs           同步（写入 / 删除过期副本）
- *   node scripts/sync-vertical.mjs --check   只检查，不同步则退出码 1
+ *   node .vitepress/scripts/sync-vertical.mjs           同步（写入 / 删除过期副本）
+ *   node .vitepress/scripts/sync-vertical.mjs --check   只检查，不同步则退出码 1
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const DEFAULT_ROOT = path.resolve(HERE, '..');
+const DEFAULT_ROOT = path.resolve(HERE, '..', '..');
 const GENERATED_BANNER =
-  '<!-- 本文件由 scripts/sync-vertical.mjs 从横排原稿自动生成，请勿手改；要改请改 novel-docs/ 下的原稿 -->\n';
+  '<!-- 本文件由 .vitepress/scripts/sync-vertical.mjs 从横排原稿自动生成，请勿手改；要改请改 novel-docs/ 下的原稿 -->\n';
 
 /** 把一份横排原稿转成竖排副本；不该派生时返回 null */
 function toVerticalSource(content) {
