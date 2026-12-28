@@ -18,7 +18,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "docs:dev": "vitepress dev",
     "docs:build": "vitepress build",
-    "docs:preview": "vitepress preview"
+    "docs:preview": "vitepress preview",
+    "vertical:sync": "node scripts/sync-vertical.mjs",
+    "vertical:check": "node scripts/sync-vertical.mjs --check"
   },
   "keywords": [],
   "devDependencies": {
