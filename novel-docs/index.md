@@ -59,7 +59,7 @@ html.dark .faq-list {
   --n-paper-soft: #2f2924;
   --n-ink: #ece3db;
   --n-ink-2: #b7aaa1;
-  --n-ink-3: #8a7d74;
+  --n-ink-3: #9a8d84;
   --n-line: #3a3530;
   --n-line-2: #463f39;
   --n-pink: #e58ba9;
@@ -310,7 +310,10 @@ html.dark .vp-doc h2::before {
   font-weight: 600;
   letter-spacing: 0.08em;
   color: var(--n-ink-3);
-  opacity: 0.8;
+  opacity: 0.9;
+}
+html.dark .work-index {
+  opacity: 0.95;
 }
 .vp-doc .work-title {
   margin: 0;
@@ -379,6 +382,9 @@ html.dark .vp-doc h2::before {
 .work-alert strong {
   font-weight: 600;
   color: inherit;
+}
+.work-alert + .work-alert {
+  margin-top: 6px;
 }
 .work-alert--amber {
   color: var(--n-amber-ink);
@@ -731,7 +737,13 @@ html.dark .faq-item[open] {
     font-size: 15px;
   }
   .novel-intro::first-letter {
-    font-size: 46px;
+    float: none;
+    margin: 0;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    color: inherit;
   }
   .notice-board {
     padding: 4px 16px 4px 14px;
