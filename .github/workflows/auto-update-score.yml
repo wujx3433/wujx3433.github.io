@@ -41,11 +41,15 @@ jobs:
           python mai.py
           python chuni.py
 
-      # 即使成绩没有变化也保留一条空提交，让每日任务始终有提交记录
-      - name: 提交并推送
+      # 只有成绩文件真的发生变化时才提交并推送；没有变化就直接跳过
+      - name: 提交并推送（有变化时）
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "actions@github.com"
           git add public/maimai.txt public/chunithm.txt
-          git commit -m "✨ 自动更新每日音游成绩" --allow-empty
+          if git diff --cached --quiet; then
+            echo "成绩没有变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "✨ 自动更新每日音游成绩"
           git push
