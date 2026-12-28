@@ -1,10 +1,11 @@
 name: 每日自动更新音游成绩
+
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
-# 开启写入权限（解决403）
+# 允许把更新后的成绩文件推回仓库
 permissions:
   contents: write
 
@@ -12,14 +13,15 @@ jobs:
   update-score:
     runs-on: ubuntu-latest
     steps:
-      - name: 拉取代码（使用PAT绕过保护分支）
+      - name: 拉取代码（含 lx-score 子模块）
         uses: actions/checkout@v4
         with:
           submodules: true
           fetch-depth: 0
-          token: ${{ secrets.PAT }} # 使用个人访问令牌绕过保护分支限制
+          # 用 PAT 推送，才能通过受保护分支的限制
+          token: ${{ secrets.PAT }}
 
-      - name: 配置Python
+      - name: 配置 Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -27,35 +29,23 @@ jobs:
       - name: 安装依赖
         run: pip install requests
 
-      # 🛠️ 调试1：打印当前路径，确认目录结构
-      - name: 查看目录结构
-        run: pwd && ls -la && ls -la modules/lx-score/
-
-      # 🚀 运行脚本（核心：强制创建public文件夹）
-      - name: 运行成绩脚本
+      # 脚本在 modules/lx-score 里运行，成绩文件写到仓库根目录的 public/
+      - name: 生成成绩文件
         env:
           LX_API: ${{ secrets.LX_API }}
           MAI_USER_ID: ${{ secrets.MAI_USER_ID }}
           CHUNI_USER_ID: ${{ secrets.CHUNI_USER_ID }}
         run: |
-          # 先确保根目录的public文件夹存在
-          mkdir -p ../../public
           mkdir -p public
-          # 进入子模块运行脚本
           cd modules/lx-score
           python mai.py
           python chuni.py
 
-      # 🛠️ 调试2：查看是否生成了txt文件
-      - name: 检查生成的文件
-        run: ls -la public/
-
-      # 🚀 强制提交（不管有没有变化，都提交，解决无commit问题）
+      # 即使成绩没有变化也保留一条空提交，让每日任务始终有提交记录
       - name: 提交并推送
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "actions@github.com"
           git add public/maimai.txt public/chunithm.txt
-          # 强制提交，哪怕文件没变化（保证一定有commit）
           git commit -m "✨ 自动更新每日音游成绩" --allow-empty
           git push
