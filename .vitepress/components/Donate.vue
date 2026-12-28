@@ -12,7 +12,7 @@
     >
       <!-- 可选：加爱发电图标 -->
       <span class="btn-icon">
-        <img src="https://static.afdiancdn.com/static/img/icons/apple-touch-icon-120x120.png" alt="爱发电" width="32" height="32">
+        <img src="https://static1.afdiancdn.com/favicon.ico" alt="爱发电" width="32" height="32">
       </span>
       <span class="btn-text">{{ btnText }}</span>
     </a>
