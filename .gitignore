@@ -7,3 +7,6 @@ node_modules
 
 # 竖排副本由 scripts/sync-vertical.mjs 在 dev/build 时自动生成
 novel-docs/vertical/
+
+# 本地草稿：不随提交发布（发布时删掉这一行，或用 git add -f 强制加入）
+novel-docs/我信.md

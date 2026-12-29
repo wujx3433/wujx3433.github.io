@@ -1,0 +1,28 @@
+#!/bin/sh
+# 草稿保护：阻止本地草稿被误提交。
+# 目前只保护 novel-docs/我信.md；以后有别的草稿，把路径加进 PROTECTED 即可
+# （记得同时在 .gitignore 里加上对应路径）。
+# 确实要提交某篇草稿时，可以临时放行：
+#   ALLOW_DRAFT_COMMIT=1 git commit -m "..."
+# 或者发布时把这行路径从这个列表和 .gitignore 里一起删掉。
+
+PROTECTED="novel-docs/我信.md"
+
+blocked=""
+for f in $PROTECTED; do
+  if [ -n "$(git diff --cached --name-only -- "$f")" ]; then
+    blocked="$blocked $f"
+  fi
+done
+
+if [ -n "$blocked" ]; then
+  echo "⛔ 提交被拦截：这些是本地草稿，不该进提交区：$blocked" >&2
+  echo "   取消暂存： git restore --staged$blocked" >&2
+  if [ "${ALLOW_DRAFT_COMMIT:-}" = "1" ]; then
+    echo "   （检测到 ALLOW_DRAFT_COMMIT=1，放行本次提交）" >&2
+  else
+    echo "   确实要提交： ALLOW_DRAFT_COMMIT=1 git commit -m \"...\"" >&2
+    exit 1
+  fi
+fi
+exit 0
